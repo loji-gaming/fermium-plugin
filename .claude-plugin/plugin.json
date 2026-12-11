@@ -3,10 +3,20 @@
   "displayName": "Fermium",
   "version": "0.1.0",
   "description": "Publish, share and search the documents, databases and apps your agents make.",
-  "author": { "name": "LOJI, LLC", "email": "hello@fermium.app", "url": "https://fermium.app" },
+  "author": {
+    "name": "LOJI, LLC",
+    "email": "hello@fermium.app",
+    "url": "https://fermium.app"
+  },
   "homepage": "https://fermium.app",
+  "privacyPolicyUrl": "https://fermium.app/legal/privacy",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/loji-gaming/fermium-plugin",
   "license": "MIT",
-  "keywords": ["fermium", "fermium mcp", "fermium.app"],
+  "keywords": [
+    "fermium",
+    "fermium mcp",
+    "fermium.app"
+  ],
   "mcpServers": "./.mcp.json"
 }
