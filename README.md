@@ -44,12 +44,12 @@ that person may see and change.
 ## Privacy Policy
 
 Fermium stores the documents you publish, your account email, and access and
-activity records. See <https://fermium.app/legal/privacy> and
-<https://fermium.app/legal/terms>.
+activity records. See the [privacy policy](https://fermium.app/legal/privacy) and the
+[terms of service](https://fermium.app/legal/terms).
 
 ## Support
 
-<hello@fermium.app>
+Write to [hello@fermium.app](mailto:hello@fermium.app).
 
 ## License
 
